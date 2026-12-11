@@ -10,7 +10,7 @@
 
 
 
-<meta name="date" content="2026-11-23" />
+<meta name="date" content="2026-12-10" />
 
 <title>The curl package: a modern R interface to libcurl</title>
 
@@ -1486,7 +1486,7 @@ font-size: 0.95em;
 
 <h1 class="title toc-ignore">The curl package: a modern R interface to
 libcurl</h1>
-<h4 class="date">2026-11-23</h4>
+<h4 class="date">2026-12-10</h4>
 
 </div>
 
@@ -1524,29 +1524,29 @@ str(req)</code></pre>
  $ url         : chr &quot;https://hb.cran.dev/get?foo=123&quot;
  $ status_code : int 200
  $ type        : chr &quot;application/json&quot;
- $ headers     : raw [1:645] 48 54 54 50 ...
+ $ headers     : raw [1:649] 48 54 54 50 ...
  $ modified    : POSIXct[1:1], format: NA
- $ times       : Named num [1:6] 0 0.101 0.153 0.222 0.34 ...
+ $ times       : Named num [1:6] 0 0.162 0.27 0.371 0.501 ...
   ..- attr(*, &quot;names&quot;)= chr [1:6] &quot;redirect&quot; &quot;namelookup&quot; &quot;connect&quot; &quot;pretransfer&quot; ...
  $ scheme      : chr &quot;https&quot;
  $ http_version: int 2
  $ method      : chr &quot;GET&quot;
- $ content     : raw [1:490] 7b 0a 20 20 ...</code></pre>
+ $ content     : raw [1:486] 7b 0a 20 20 ...</code></pre>
 <pre class="r"><code>parse_headers(req$headers)</code></pre>
-<pre><code> [1] &quot;HTTP/2 200 &quot;                                                                                                                                                                                                                                                       
- [2] &quot;date: Mon, 23 Nov 2026 18:28:02 GMT&quot;                                                                                                                                                                                                                               
- [3] &quot;content-type: application/json&quot;                                                                                                                                                                                                                                    
- [4] &quot;server: cloudflare&quot;                                                                                                                                                                                                                                                
- [5] &quot;access-control-allow-origin: *&quot;                                                                                                                                                                                                                                    
- [6] &quot;access-control-allow-credentials: true&quot;                                                                                                                                                                                                                            
- [7] &quot;x-powered-by: Flask&quot;                                                                                                                                                                                                                                               
- [8] &quot;x-processed-time: 0&quot;                                                                                                                                                                                                                                               
- [9] &quot;nel: {\&quot;report_to\&quot;:\&quot;cf-nel\&quot;,\&quot;success_fraction\&quot;:0.0,\&quot;max_age\&quot;:604800}&quot;                                                                                                                                                                                       
-[10] &quot;cf-cache-status: DYNAMIC&quot;                                                                                                                                                                                                                                          
-[11] &quot;report-to: {\&quot;group\&quot;:\&quot;cf-nel\&quot;,\&quot;max_age\&quot;:604800,\&quot;endpoints\&quot;:[{\&quot;url\&quot;:\&quot;https://a.nel.cloudflare.com/report/v4?s=dc8Gnrgp9w2pmgeKODSqdB1OMHN8ErCwXsISejpPQsSMtew68uUqB6io80snR1WzG46gJcmCu9vJyo473SLsdUsDp6fXzmxM1gTOm9V6vmhLEcu22xWq1mp%2BZWwpCA%3D%3D\&quot;}]}&quot;
-[12] &quot;content-encoding: gzip&quot;                                                                                                                                                                                                                                            
-[13] &quot;cf-ray: a5f23b3d1cd7ed7d-MIA&quot;                                                                                                                                                                                                                                      
-[14] &quot;alt-svc: h3=\&quot;:443\&quot;; ma=86400&quot;                                                                                                                                                                                                                                    </code></pre>
+<pre><code> [1] &quot;HTTP/2 200 &quot;                                                                                                                                                                                                                                                           
+ [2] &quot;date: Thu, 10 Dec 2026 18:09:36 GMT&quot;                                                                                                                                                                                                                                   
+ [3] &quot;content-type: application/json&quot;                                                                                                                                                                                                                                        
+ [4] &quot;server: cloudflare&quot;                                                                                                                                                                                                                                                    
+ [5] &quot;access-control-allow-origin: *&quot;                                                                                                                                                                                                                                        
+ [6] &quot;access-control-allow-credentials: true&quot;                                                                                                                                                                                                                                
+ [7] &quot;x-powered-by: Flask&quot;                                                                                                                                                                                                                                                   
+ [8] &quot;x-processed-time: 0&quot;                                                                                                                                                                                                                                                   
+ [9] &quot;nel: {\&quot;report_to\&quot;:\&quot;cf-nel\&quot;,\&quot;success_fraction\&quot;:0.0,\&quot;max_age\&quot;:604800}&quot;                                                                                                                                                                                           
+[10] &quot;cf-cache-status: DYNAMIC&quot;                                                                                                                                                                                                                                              
+[11] &quot;report-to: {\&quot;group\&quot;:\&quot;cf-nel\&quot;,\&quot;max_age\&quot;:604800,\&quot;endpoints\&quot;:[{\&quot;url\&quot;:\&quot;https://a.nel.cloudflare.com/report/v4?s=W8fJb2rNAYPPrsCvaCp1WYLOhIzxefjoBIkKzh6je83Hh%2FgA0dpAhDji3j5hl6fNbpLmBe4snjyB3i51GYZXB0djGUSUwTlFvoRI%2FfS7WLdW724Af116qU2t9%2Bzj1Q%3D%3D\&quot;}]}&quot;
+[12] &quot;content-encoding: gzip&quot;                                                                                                                                                                                                                                                
+[13] &quot;cf-ray: a67e33988d4a094d-ATL&quot;                                                                                                                                                                                                                                          
+[14] &quot;alt-svc: h3=\&quot;:443\&quot;; ma=86400&quot;                                                                                                                                                                                                                                        </code></pre>
 <pre class="r"><code>jsonlite::prettify(rawToChar(req$content))</code></pre>
 <pre><code>{
     &quot;args&quot;: {
@@ -1556,14 +1556,14 @@ str(req)</code></pre>
         &quot;Accept&quot;: &quot;*/*&quot;,
         &quot;Accept-Encoding&quot;: &quot;gzip, br&quot;,
         &quot;Cdn-Loop&quot;: &quot;cloudflare; loops=1&quot;,
-        &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;,
+        &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;,
         &quot;Cf-Ipcountry&quot;: &quot;CO&quot;,
-        &quot;Cf-Ray&quot;: &quot;a5f23b3d1cd7ed7d-EWR&quot;,
+        &quot;Cf-Ray&quot;: &quot;a67e33988d4a094d-EWR&quot;,
         &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;,
         &quot;Host&quot;: &quot;httpbin:8080&quot;,
         &quot;User-Agent&quot;: &quot;R (4.6.2 aarch64-apple-darwin23 aarch64 darwin27.2.0)&quot;
     },
-    &quot;origin&quot;: &quot;177.253.218.90&quot;,
+    &quot;origin&quot;: &quot;179.1.78.174&quot;,
     &quot;url&quot;: &quot;https://httpbin:8080/get?foo=123&quot;
 }
  </code></pre>
@@ -1590,14 +1590,14 @@ jsonlite::prettify(readLines(tmp))</code></pre>
         &quot;Accept&quot;: &quot;*/*&quot;,
         &quot;Accept-Encoding&quot;: &quot;gzip, br&quot;,
         &quot;Cdn-Loop&quot;: &quot;cloudflare; loops=1&quot;,
-        &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;,
+        &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;,
         &quot;Cf-Ipcountry&quot;: &quot;CO&quot;,
-        &quot;Cf-Ray&quot;: &quot;a5f23b3e2978ed7d-EWR&quot;,
+        &quot;Cf-Ray&quot;: &quot;a67e3399b832094d-EWR&quot;,
         &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;,
         &quot;Host&quot;: &quot;httpbin:8080&quot;,
         &quot;User-Agent&quot;: &quot;R (4.6.2 aarch64-apple-darwin23 aarch64 darwin27.2.0)&quot;
     },
-    &quot;origin&quot;: &quot;177.253.218.90&quot;,
+    &quot;origin&quot;: &quot;179.1.78.174&quot;,
     &quot;url&quot;: &quot;https://httpbin:8080/get?bar=456&quot;
 }
  </code></pre>
@@ -1627,14 +1627,14 @@ cat(out, sep = &quot;\n&quot;)</code></pre>
 out &lt;- readLines(con)
 close(con)
 cat(out, sep = &quot;\n&quot;)</code></pre>
-<pre><code>    &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;, 
+<pre><code>    &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;, 
     &quot;Cf-Ipcountry&quot;: &quot;CO&quot;, 
-    &quot;Cf-Ray&quot;: &quot;a5f23b41192cb0ae-EWR&quot;, 
+    &quot;Cf-Ray&quot;: &quot;a67e339c0885f454-EWR&quot;, 
     &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;, 
     &quot;Host&quot;: &quot;httpbin:8080&quot;, 
     &quot;User-Agent&quot;: &quot;R (4.6.2 aarch64-apple-darwin23 aarch64 darwin27.2.0)&quot;
   }, 
-  &quot;origin&quot;: &quot;177.253.218.90&quot;, 
+  &quot;origin&quot;: &quot;179.1.78.174&quot;, 
   &quot;url&quot;: &quot;https://httpbin:8080/get&quot;
 }</code></pre>
 <p>The example shows how to use <code>readLines</code> on an opened
@@ -1682,8 +1682,8 @@ request completes.</p>
 out &lt;- multi_run(pool = pool)</code></pre>
 <pre><code>failure: Could not resolve hostname [doesnotexit.xyz]:
 Could not resolve host: doesnotexit.xyz 
-success: https://cloud.r-project.org/ : HTTP: 200 
 success: https://www.google.com/ : HTTP: 200 
+success: https://cloud.r-project.org/ : HTTP: 200 
 success: https://hb.cran.dev/blabla : HTTP: 404 </code></pre>
 <pre class="r"><code>print(out)</code></pre>
 <pre><code>$success
@@ -1905,9 +1905,9 @@ jsonlite::prettify(rawToChar(req$content))</code></pre>
         &quot;Accept-Encoding&quot;: &quot;gzip, br&quot;,
         &quot;Cache-Control&quot;: &quot;no-cache&quot;,
         &quot;Cdn-Loop&quot;: &quot;cloudflare; loops=1&quot;,
-        &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;,
+        &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;,
         &quot;Cf-Ipcountry&quot;: &quot;CO&quot;,
-        &quot;Cf-Ray&quot;: &quot;a5f23b490bc5ed7d-EWR&quot;,
+        &quot;Cf-Ray&quot;: &quot;a67e33a5dce9094d-EWR&quot;,
         &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;,
         &quot;Content-Length&quot;: &quot;11&quot;,
         &quot;Content-Type&quot;: &quot;text/moo&quot;,
@@ -1915,7 +1915,7 @@ jsonlite::prettify(rawToChar(req$content))</code></pre>
         &quot;User-Agent&quot;: &quot;A cow&quot;
     },
     &quot;json&quot;: null,
-    &quot;origin&quot;: &quot;177.253.218.90&quot;,
+    &quot;origin&quot;: &quot;179.1.78.174&quot;,
     &quot;url&quot;: &quot;https://httpbin:8080/post&quot;
 }
  </code></pre>
@@ -1939,9 +1939,9 @@ jsonlite::prettify(readLines(con))</code></pre>
         &quot;Accept-Encoding&quot;: &quot;gzip, br&quot;,
         &quot;Cache-Control&quot;: &quot;no-cache&quot;,
         &quot;Cdn-Loop&quot;: &quot;cloudflare; loops=1&quot;,
-        &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;,
+        &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;,
         &quot;Cf-Ipcountry&quot;: &quot;CO&quot;,
-        &quot;Cf-Ray&quot;: &quot;a5f23b4adb02052d-EWR&quot;,
+        &quot;Cf-Ray&quot;: &quot;a67e33a80b6f235e-EWR&quot;,
         &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;,
         &quot;Content-Length&quot;: &quot;11&quot;,
         &quot;Content-Type&quot;: &quot;text/moo&quot;,
@@ -1949,7 +1949,7 @@ jsonlite::prettify(readLines(con))</code></pre>
         &quot;User-Agent&quot;: &quot;A cow&quot;
     },
     &quot;json&quot;: null,
-    &quot;origin&quot;: &quot;177.253.218.90&quot;,
+    &quot;origin&quot;: &quot;179.1.78.174&quot;,
     &quot;url&quot;: &quot;https://httpbin:8080/post&quot;
 }
  </code></pre>
@@ -1974,9 +1974,9 @@ jsonlite::prettify(readLines(tmp))</code></pre>
         &quot;Accept-Encoding&quot;: &quot;gzip, br&quot;,
         &quot;Cache-Control&quot;: &quot;no-cache&quot;,
         &quot;Cdn-Loop&quot;: &quot;cloudflare; loops=1&quot;,
-        &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;,
+        &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;,
         &quot;Cf-Ipcountry&quot;: &quot;CO&quot;,
-        &quot;Cf-Ray&quot;: &quot;a5f23b4c297ded7d-EWR&quot;,
+        &quot;Cf-Ray&quot;: &quot;a67e33a96c81094d-EWR&quot;,
         &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;,
         &quot;Content-Length&quot;: &quot;11&quot;,
         &quot;Content-Type&quot;: &quot;text/moo&quot;,
@@ -1984,7 +1984,7 @@ jsonlite::prettify(readLines(tmp))</code></pre>
         &quot;User-Agent&quot;: &quot;A cow&quot;
     },
     &quot;json&quot;: null,
-    &quot;origin&quot;: &quot;177.253.218.90&quot;,
+    &quot;origin&quot;: &quot;179.1.78.174&quot;,
     &quot;url&quot;: &quot;https://httpbin:8080/post&quot;
 }
  </code></pre>
@@ -2007,9 +2007,9 @@ out &lt;- multi_run()</code></pre>
     &quot;Accept-Encoding&quot;: &quot;gzip, br&quot;, 
     &quot;Cache-Control&quot;: &quot;no-cache&quot;, 
     &quot;Cdn-Loop&quot;: &quot;cloudflare; loops=1&quot;, 
-    &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;, 
+    &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;, 
     &quot;Cf-Ipcountry&quot;: &quot;CO&quot;, 
-    &quot;Cf-Ray&quot;: &quot;a5f23b4e1e4f86b3-EWR&quot;, 
+    &quot;Cf-Ray&quot;: &quot;a67e33aba8d36d47-EWR&quot;, 
     &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;, 
     &quot;Content-Length&quot;: &quot;11&quot;, 
     &quot;Content-Type&quot;: &quot;text/moo&quot;, 
@@ -2017,7 +2017,7 @@ out &lt;- multi_run()</code></pre>
     &quot;User-Agent&quot;: &quot;A cow&quot;
   }, 
   &quot;json&quot;: null, 
-  &quot;origin&quot;: &quot;177.253.218.90&quot;, 
+  &quot;origin&quot;: &quot;179.1.78.174&quot;, 
   &quot;url&quot;: &quot;https://httpbin:8080/post&quot;
 }</code></pre>
 <div id="reading-cookies" class="section level3">
@@ -2070,11 +2070,11 @@ possible, eliminating TCP/SSL handshaking overhead:</p>
 <pre class="r"><code>req &lt;- curl_fetch_memory(&quot;https://api.github.com/users/ropensci&quot;)
 req$times</code></pre>
 <pre><code>     redirect    namelookup       connect   pretransfer starttransfer         total 
-     0.000000      0.009863      0.076967      0.153429      0.330350      0.330604 </code></pre>
+     0.000000      0.009589      0.092007      0.187586      0.365065      0.365394 </code></pre>
 <pre class="r"><code>req2 &lt;- curl_fetch_memory(&quot;https://api.github.com/users/rstudio&quot;)
 req2$times</code></pre>
 <pre><code>     redirect    namelookup       connect   pretransfer starttransfer         total 
-     0.000000      0.000000      0.000000      0.000208      0.162475      0.162699 </code></pre>
+     0.000000      0.000000      0.000000      0.000235      0.167644      0.167907 </code></pre>
 <p>If you really need to re-use a handle, do note that that curl does
 not cleanup the handle after each request. All of the options and
 internal fields will linger around for all future request until
@@ -2141,9 +2141,9 @@ res$content |&gt; rawToChar() |&gt; jsonlite::prettify()</code></pre>
         &quot;Accept-Encoding&quot;: &quot;gzip, br&quot;,
         &quot;Cache-Control&quot;: &quot;no-cache&quot;,
         &quot;Cdn-Loop&quot;: &quot;cloudflare; loops=1&quot;,
-        &quot;Cf-Connecting-Ip&quot;: &quot;177.253.218.90&quot;,
+        &quot;Cf-Connecting-Ip&quot;: &quot;179.1.78.174&quot;,
         &quot;Cf-Ipcountry&quot;: &quot;CO&quot;,
-        &quot;Cf-Ray&quot;: &quot;a5f23b5c0cdaed7d-EWR&quot;,
+        &quot;Cf-Ray&quot;: &quot;a67e33ba9a9e094d-EWR&quot;,
         &quot;Cf-Visitor&quot;: &quot;{\&quot;scheme\&quot;:\&quot;https\&quot;}&quot;,
         &quot;Content-Length&quot;: &quot;11&quot;,
         &quot;Content-Type&quot;: &quot;text/moo&quot;,
@@ -2151,7 +2151,7 @@ res$content |&gt; rawToChar() |&gt; jsonlite::prettify()</code></pre>
         &quot;User-Agent&quot;: &quot;A cow&quot;
     },
     &quot;json&quot;: null,
-    &quot;origin&quot;: &quot;177.253.218.90&quot;,
+    &quot;origin&quot;: &quot;179.1.78.174&quot;,
     &quot;url&quot;: &quot;https://httpbin:8080/post&quot;
 }
  </code></pre>
